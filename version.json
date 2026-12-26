@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
-  "url": "./inkpage-web-v0.2.0.zip",
-  "sha256": "a2f188c709a7e6c03ede31c9f35b269d6851cc57dc98b56b233f5fadfb357811",
-  "size": 50801,
+  "version": "0.2.1",
+  "url": "./inkpage-web-v0.2.1.zip",
+  "sha256": "e0a6c49769d89bfac5479048c4eb2f8aee7734fc6687086daa698c3da5a26de4",
+  "size": 52437,
   "minNativeCode": 3,
-  "notes": "新增安卓状态栏安全区适配与 GitHub Releases 轻量热更新引擎",
-  "releasedAt": "2026-12-26T13:01:39.155Z"
+  "notes": "新增翻页动效（拟真纸翻 / 平滑滑动 / 静谧淡入 / 无动画）及手机端跟手拖拽翻页",
+  "releasedAt": "2026-12-26T13:31:01.386Z"
 }
