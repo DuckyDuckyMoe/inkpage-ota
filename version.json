@@ -1,9 +1,9 @@
 {
-  "version": "0.2.2",
-  "url": "./inkpage-web-v0.2.2.zip",
-  "sha256": "8e99a25429b067546eae939d3d249b9f7f1883173fc357a1a332abe0cc374282",
-  "size": 56067,
-  "minNativeCode": 3,
-  "notes": "手感与视觉升级：单手翻页热区（双侧/右手/左手/仅滑）、拖拽实时纸边阴影、字间距调节与中文避头尾、跟随系统深浅色、纸感定制确认弹窗",
-  "releasedAt": "2026-12-26T13:56:13.104Z"
+  "version": "0.2.4",
+  "url": "./inkpage-web-v0.2.4.zip",
+  "sha256": "88320c53b69994d79bc22ba41ec695e45968b0dfaa5b38165ff9be05d195e454",
+  "size": 60223,
+  "minNativeCode": 4,
+  "notes": "修复顶部原生白底标题栏遮挡；合入 v0.2.3 追读与数据安全升级",
+  "releasedAt": "2026-12-26T14:13:02.904Z"
 }
