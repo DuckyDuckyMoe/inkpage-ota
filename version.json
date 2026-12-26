@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "url": "./inkpage-web-v0.2.0.zip",
+  "sha256": "a2f188c709a7e6c03ede31c9f35b269d6851cc57dc98b56b233f5fadfb357811",
+  "size": 50801,
+  "minNativeCode": 3,
+  "notes": "新增安卓状态栏安全区适配与 GitHub Releases 轻量热更新引擎",
+  "releasedAt": "2026-12-26T13:01:39.155Z"
+}
