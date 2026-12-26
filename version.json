@@ -1,9 +1,9 @@
 {
-  "version": "0.2.4",
-  "url": "./inkpage-web-v0.2.4.zip",
-  "sha256": "88320c53b69994d79bc22ba41ec695e45968b0dfaa5b38165ff9be05d195e454",
-  "size": 60223,
-  "minNativeCode": 4,
-  "notes": "修复顶部原生白底标题栏遮挡；合入 v0.2.3 追读与数据安全升级",
-  "releasedAt": "2026-12-26T14:13:02.904Z"
+  "version": "0.3.0",
+  "url": "./inkpage-web-v0.3.0.zip",
+  "sha256": "94a812bd65a342160cf2f1edee8c989b9c44f3afc038a4fa3cd3e005d7c3f81f",
+  "size": 61561,
+  "minNativeCode": 5,
+  "notes": "墨笺 v0.3.0 原生里程碑：定制桌面图标与宣纸启动图、系统关联打开 .txt、音量键翻页、阅读常亮与独立亮度调节、彻底移除顶部白底标题栏",
+  "releasedAt": "2026-12-26T14:22:22.386Z"
 }
