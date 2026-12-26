@@ -1,9 +1,9 @@
 {
   "version": "0.2.1",
   "url": "./inkpage-web-v0.2.1.zip",
-  "sha256": "e0a6c49769d89bfac5479048c4eb2f8aee7734fc6687086daa698c3da5a26de4",
-  "size": 52437,
+  "sha256": "bb1e40d5292676b3f2c0f6d4868a5e44362bea8c2fd0ddded705ee0823edaf0e",
+  "size": 53964,
   "minNativeCode": 3,
-  "notes": "新增翻页动效（拟真纸翻 / 平滑滑动 / 静谧淡入 / 无动画）及手机端跟手拖拽翻页",
-  "releasedAt": "2026-12-26T13:31:01.386Z"
+  "notes": "新增翻页动效（拟真纸翻/滑动/淡入/无）与跟手拖拽；分离移动端与 Web 端交互（隐藏移动端快捷键与拖拽提示）；将版本与热更新迁至首页「设置」",
+  "releasedAt": "2026-12-26T13:46:37.616Z"
 }
